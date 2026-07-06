@@ -220,25 +220,6 @@ p:last-child {
     font-size: 0;
 }
 
-.placeholder-label {
-    position: relative;
-    z-index: 1;
-    padding: 10px 14px;
-    border: 1px solid rgba(17, 94, 89, 0.24);
-    border-radius: 8px;
-    color: var(--primary-dark);
-    background: rgba(255, 255, 255, 0.78);
-    font-weight: 700;
-}
-
-.feature-image figcaption {
-    padding: 14px 18px;
-    color: var(--muted);
-    font-size: 0.92rem;
-    background: var(--surface);
-    border-top: 1px solid var(--line);
-}
-
 .side-image {
     position: sticky;
     top: 96px;
